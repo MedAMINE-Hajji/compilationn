@@ -1,0 +1,28 @@
+// Programme exemple MiniLang
+// Ce programme calcule la somme des N premiers nombres
+
+programme SommeNombres
+debut
+    // Initialisation
+    n := 10;
+    somme := 0;
+    i := 1;
+    
+    // Boucle de calcul de la somme
+    tantque i <= n faire
+        somme := somme + i;
+        i := i + 1;
+    fintantque;
+    
+    // Afficher le résultat
+    ecrire somme;
+    
+    // Vérifier si la somme est correcte (n*(n+1)/2 = 55 pour n=10)
+    si somme = 55 alors
+        correct := 1;
+    sinon
+        correct := 0;
+    finsi;
+    
+    ecrire correct;
+fin

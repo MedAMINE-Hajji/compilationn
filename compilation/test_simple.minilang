@@ -1,0 +1,5 @@
+programme Test
+debut
+    x := 10;
+    ecrire x;
+fin

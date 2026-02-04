@@ -1,0 +1,25 @@
+programme TestComplet
+debut
+    // Test complet avec toutes les fonctionnalités
+    n := 10;
+    somme := 0;
+    i := 1;
+    
+    // Boucle pour calculer la somme de 1 à n
+    tantque i <= n faire
+        somme := somme + i;
+        i := i + 1;
+    fintantque;
+    
+    // Afficher le résultat
+    ecrire somme;
+    
+    // Test conditionnel
+    si somme > 50 alors
+        resultat := 1;
+    sinon
+        resultat := 0;
+    finsi;
+    
+    ecrire resultat;
+fin

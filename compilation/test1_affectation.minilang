@@ -1,0 +1,4 @@
+programme Test1
+debut
+    x := 5;
+fin

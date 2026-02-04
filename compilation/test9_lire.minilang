@@ -1,0 +1,6 @@
+programme TestLire
+debut
+    lire x;
+    y := x * 2;
+    ecrire y;
+fin

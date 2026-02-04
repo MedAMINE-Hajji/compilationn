@@ -1,0 +1,10 @@
+programme Test2
+debut
+    a := 10;
+    b := 20;
+    c := a + b;
+    d := c - 5;
+    e := d * 2;
+    f := e / 3;
+    ecrire f;
+fin

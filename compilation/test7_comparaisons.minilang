@@ -1,0 +1,23 @@
+programme Test7
+debut
+    a := 5;
+    b := 10;
+    si a < b alors
+        c := 1;
+    finsi;
+    si a > b alors
+        d := 1;
+    finsi;
+    si a <= 5 alors
+        e := 1;
+    finsi;
+    si b >= 10 alors
+        f := 1;
+    finsi;
+    si a = 5 alors
+        g := 1;
+    finsi;
+    si a <> b alors
+        h := 1;
+    finsi;
+fin

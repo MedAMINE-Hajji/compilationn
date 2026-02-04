@@ -1,0 +1,19 @@
+// Programme exemple 2 - Maximum de deux nombres
+
+programme Maximum
+debut
+    a := 25;
+    b := 17;
+    
+    si a > b alors
+        max := a;
+    sinon
+        max := b;
+    finsi;
+    
+    ecrire max;
+    
+    // Calcul de la différence
+    diff := a - b;
+    ecrire diff;
+fin

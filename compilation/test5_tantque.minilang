@@ -1,0 +1,8 @@
+programme Test5
+debut
+    i := 0;
+    tantque i < 5 faire
+        ecrire i;
+        i := i + 1;
+    fintantque;
+fin

@@ -1,0 +1,6 @@
+programme Exemple
+debut
+    x := 5;
+    y := x + 3;
+    ecrire y;
+fin

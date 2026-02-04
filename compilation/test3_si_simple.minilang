@@ -1,0 +1,8 @@
+programme Test3
+debut
+    x := 10;
+    si x > 5 alors
+        y := 1;
+    finsi;
+    ecrire y;
+fin
