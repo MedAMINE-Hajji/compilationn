@@ -1,0 +1,40 @@
+programme TestComplet
+debut
+    // Test de toutes les unités lexicales
+    
+    // Déclarations et affectations
+    n := 10;
+    compteur := 0;
+    resultat := 0;
+    
+    // Test lire
+    lire valeur;
+    
+    // Test expressions arithmétiques simples
+    a := n + 5;
+    b := a * 2;
+    c := b - 3;
+    d := c / 1;
+    
+    // Test tantque avec condition
+    tantque compteur < n faire
+        resultat := resultat + compteur;
+        compteur := compteur + 1;
+    fintantque;
+    
+    // Test si avec sinon
+    si resultat > 100 alors
+        ecrire resultat;
+    sinon
+        si resultat = 0 alors
+            ecrire 0;
+        finsi;
+    finsi;
+    
+    // Test toutes les comparaisons
+    si n <= 10 alors
+        test1 := 1;
+    finsi;
+    // Test ecrire
+    ecrire test1;
+fin

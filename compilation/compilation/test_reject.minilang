@@ -1,0 +1,8 @@
+programme TestErreur
+debut
+    // Erreur: manque point-virgule après affectation
+    x := 10
+    
+    // Cette ligne ne sera jamais atteinte
+    ecrire x;
+fin
